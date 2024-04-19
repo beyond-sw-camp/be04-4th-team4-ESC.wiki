@@ -1,0 +1,1 @@
+![image](https://github.com/dongh810/ESC-English_Study_Club-develop/assets/105986200/5b5bf0b4-8d35-43fb-8578-b10a57bf3f2d)
