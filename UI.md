@@ -5,6 +5,34 @@
 ![녹음-2024-04-22-121737](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/64297541/b8eb6b61-c185-4389-ac32-d8f5caa470aa)
 </details>
 
+<details> 
+<summary> 로그인 </summary>
+
+![로그인](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/105986200/56b183ee-a5dc-4082-959b-2c69cf0c9859)
+</details>
+
+<details> 
+<summary> 회원가입 </summary>
+
+![회원가입](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/105986200/8f228352-43e6-4c65-8076-13c96f3ca6f5)
+
+</details>
+
+<details> 
+<summary> 아이디 찾기 </summary>
+
+![아이디-찾기](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/105986200/bf4f8c36-de8a-488b-9523-9d998006392f)
+
+</details>
+
+<details> 
+<summary> 비밀번호 재설정 </summary>
+
+![비밀번호-재설정](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/105986200/b96d50f2-a1cd-4da8-a7aa-2ffd1b4c0623)
+
+</details>
+
+
 <details>
 <summary> 모집글 목록 화면 </summary>
 
