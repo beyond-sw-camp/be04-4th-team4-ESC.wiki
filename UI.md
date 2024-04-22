@@ -104,3 +104,27 @@
 
 ![스터디 일정 수정](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/579564ee-1fc3-4385-b992-08c24da8f733)
 </details>
+
+<details>
+<summary> 마이 페이지 화면 </summary>
+
+![마이페이지](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/115036933/6fdb7d2b-3786-4c68-905b-0399eca6fff0)
+</details>
+
+<details>
+<summary> 로그 생성 페이지 화면 </summary>
+
+![로그생성](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/115036933/bb8cd6a4-bbdf-4557-9eb2-4e40f99811ef)
+</details>
+
+<details>
+<summary> 로그 수정 페이지 화면 </summary>
+
+![로그 수정](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/115036933/84a82fa5-5175-48d5-97d7-e6bdd25d4448)
+</details>
+
+<details>
+<summary> 로그 삭제 페이지 화면 </summary>
+
+![로그 삭제](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/115036933/ce7a78a9-4dc8-48e5-9f22-7484f060c39d)
+</details>
