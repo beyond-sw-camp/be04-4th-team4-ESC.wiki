@@ -74,3 +74,33 @@
 
 ![녹음-2024-04-22-124435](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/64297541/032767c5-47eb-4c53-be79-4fe465b4c8db)
 </details>
+
+<details>
+<summary> 스터디 일정 목록 </summary>
+
+![스터디 일정 목록](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/c1791818-4029-4e12-a217-a44fe8cf23ac)
+</details>
+
+<details>
+<summary> 멤버 개인 일정 </summary>
+
+![Vite-App-Chrome-2024-04-22-12-48-35](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/59f15426-ddb8-4445-8070-cc8f56ca04a7)
+</details>
+
+<details>
+<summary> 멤버 전체 일정 </summary>
+
+![Vite-App-Chrome-2024-04-22-14-06-55](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/513fd0a0-8064-4bb8-b580-f66d0466edbc)
+</details>
+
+<details>
+<summary> 스터디 상세 일정 </summary>
+
+![스터디 일정 상세](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/d0b25c27-ec10-455f-b667-0dbb6100f7ad)
+</details>
+
+<details>
+<summary> 스터디 일정 수정 </summary>
+
+![스터디 일정 수정](https://github.com/beyond-sw-camp/be04-4th-team4-ESC/assets/127740594/579564ee-1fc3-4385-b992-08c24da8f733)
+</details>
